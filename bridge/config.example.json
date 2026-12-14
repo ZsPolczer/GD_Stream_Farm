@@ -1,0 +1,13 @@
+{
+  "tiktokUsername": "your_tiktok_username",
+  "ownerUsername": "your_tiktok_username",
+  "port": 38473,
+  "levelRequests": true,
+  "giftActions": {
+    "rose": { "action": "slow", "seconds": 10 },
+    "tiktok": { "action": "speed", "seconds": 10 },
+    "galaxy": { "action": "reset", "seconds": 0 }
+  },
+  "defaultGiftAction": null,
+  "followAction": { "action": "slow", "seconds": 5 }
+}

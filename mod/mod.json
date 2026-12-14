@@ -1,0 +1,66 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081",
+    "ios": "2.2081"
+  },
+  "id": "zombimate.livecontrol",
+  "name": "TikTok Live Control",
+  "version": "v0.1.0",
+  "developer": "zombimate",
+  "description": "TikTok gifts and chat control Geometry Dash. Slow down, speed up, reset, or open a requested level.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enable live control",
+      "description": "Read events from the local TikTok bridge.",
+      "default": true
+    },
+    "bridge-url": {
+      "type": "string",
+      "name": "Bridge URL",
+      "description": "Address of the local bridge server.",
+      "default": "http://127.0.0.1:38473"
+    },
+    "slow-speed": {
+      "type": "float",
+      "name": "Slow multiplier",
+      "description": "Game speed for slow gifts. 0.5 is half speed.",
+      "default": 0.5,
+      "min": 0.25,
+      "max": 1.0
+    },
+    "fast-speed": {
+      "type": "float",
+      "name": "Fast multiplier",
+      "description": "Game speed for speed gifts. 1.5 is 150% speed.",
+      "default": 1.5,
+      "min": 1.0,
+      "max": 2.0
+    },
+    "effect-seconds": {
+      "type": "float",
+      "name": "Default effect time (seconds)",
+      "description": "Used when a gift has no own time.",
+      "default": 10.0,
+      "min": 1.0,
+      "max": 60.0
+    },
+    "level-requests": {
+      "type": "bool",
+      "name": "Allow level requests",
+      "description": "Let chat commands like !Bloodbath open levels.",
+      "default": true
+    },
+    "level-cooldown": {
+      "type": "float",
+      "name": "Level request cooldown (seconds)",
+      "description": "Minimum time between level requests.",
+      "default": 30.0,
+      "min": 0.0,
+      "max": 600.0
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "$comment": "Popular Geometry Dash levels for chat requests. Names and IDs checked on 2026-12-14.",
+  "$comment": "Popular Geometry Dash levels for chat requests. Main, classic and famous extreme levels checked with GDBrowser on 2026-12-14; demonlist from Pointercrate on the same day.",
   "sources": [
     "https://pointercrate.com/api/v2/demons/listed?limit=100",
     "https://gdbrowser.com/api/search/<level name>",
@@ -180,6 +180,56 @@
       "name": "Future Funk",
       "id": 44062068,
       "category": "classic"
+    },
+    {
+      "name": "Bloodlust",
+      "id": 42584142,
+      "category": "extreme"
+    },
+    {
+      "name": "UNKNOWN",
+      "id": 88203501,
+      "category": "extreme"
+    },
+    {
+      "name": "The Golden",
+      "id": 60978746,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Club",
+      "id": 68600127,
+      "category": "extreme"
+    },
+    {
+      "name": "Sonic Wave Infinity",
+      "id": 69685815,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Circles",
+      "id": 12169905,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Circles II",
+      "id": 18939686,
+      "category": "extreme"
+    },
+    {
+      "name": "Death Corridor",
+      "id": 10314379,
+      "category": "extreme"
+    },
+    {
+      "name": "Death Corridor Z",
+      "id": 38403655,
+      "category": "extreme"
+    },
+    {
+      "name": "Sakupen End",
+      "id": 100856004,
+      "category": "extreme"
     },
     {
       "name": "GRIEF",

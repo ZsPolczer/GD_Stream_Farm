@@ -1,0 +1,730 @@
+{
+  "$comment": "Popular Geometry Dash levels for chat requests. Main, classic and famous extreme levels checked with GDBrowser on 2026-12-14; demonlist from Pointercrate on the same day.",
+  "sources": [
+    "https://pointercrate.com/api/v2/demons/listed?limit=100",
+    "https://gdbrowser.com/api/search/<level name>",
+    "https://gdbrowser.com/api/level/<level id>"
+  ],
+  "levels": [
+    {
+      "name": "Stereo Madness",
+      "id": 1,
+      "category": "main"
+    },
+    {
+      "name": "Back On Track",
+      "id": 2,
+      "category": "main"
+    },
+    {
+      "name": "Polargeist",
+      "id": 3,
+      "category": "main"
+    },
+    {
+      "name": "Dry Out",
+      "id": 4,
+      "category": "main"
+    },
+    {
+      "name": "Base After Base",
+      "id": 5,
+      "category": "main"
+    },
+    {
+      "name": "Can't Let Go",
+      "id": 6,
+      "category": "main"
+    },
+    {
+      "name": "Jumper",
+      "id": 7,
+      "category": "main"
+    },
+    {
+      "name": "Time Machine",
+      "id": 8,
+      "category": "main"
+    },
+    {
+      "name": "Cycles",
+      "id": 9,
+      "category": "main"
+    },
+    {
+      "name": "xStep",
+      "id": 10,
+      "category": "main"
+    },
+    {
+      "name": "Clutterfunk",
+      "id": 11,
+      "category": "main"
+    },
+    {
+      "name": "Theory of Everything",
+      "id": 12,
+      "category": "main"
+    },
+    {
+      "name": "Electroman Adventures",
+      "id": 13,
+      "category": "main"
+    },
+    {
+      "name": "Clubstep",
+      "id": 14,
+      "category": "main"
+    },
+    {
+      "name": "Electrodynamix",
+      "id": 15,
+      "category": "main"
+    },
+    {
+      "name": "Hexagon Force",
+      "id": 16,
+      "category": "main"
+    },
+    {
+      "name": "Blast Processing",
+      "id": 17,
+      "category": "main"
+    },
+    {
+      "name": "Theory of Everything 2",
+      "id": 18,
+      "category": "main"
+    },
+    {
+      "name": "Geometrical Dominator",
+      "id": 19,
+      "category": "main"
+    },
+    {
+      "name": "Deadlocked",
+      "id": 20,
+      "category": "main"
+    },
+    {
+      "name": "Fingerdash",
+      "id": 21,
+      "category": "main"
+    },
+    {
+      "name": "Dash",
+      "id": 22,
+      "category": "main"
+    },
+    {
+      "name": "Bloodbath",
+      "id": 10565740,
+      "category": "classic"
+    },
+    {
+      "name": "Nine Circles",
+      "id": 4284013,
+      "category": "classic"
+    },
+    {
+      "name": "Sonic Wave",
+      "id": 26681070,
+      "category": "classic"
+    },
+    {
+      "name": "Cataclysm",
+      "id": 3979721,
+      "category": "classic"
+    },
+    {
+      "name": "Windy Landscape",
+      "id": 4957691,
+      "category": "classic"
+    },
+    {
+      "name": "Yatagarasu",
+      "id": 28220417,
+      "category": "classic"
+    },
+    {
+      "name": "Sakupen Hell",
+      "id": 23262780,
+      "category": "classic"
+    },
+    {
+      "name": "Tartarus",
+      "id": 59075347,
+      "category": "classic"
+    },
+    {
+      "name": "The Nightmare",
+      "id": 13519,
+      "category": "classic"
+    },
+    {
+      "name": "The Lightning Road",
+      "id": 55520,
+      "category": "classic"
+    },
+    {
+      "name": "Demon Park",
+      "id": 10109,
+      "category": "classic"
+    },
+    {
+      "name": "Death Moon",
+      "id": 8660411,
+      "category": "classic"
+    },
+    {
+      "name": "Future Funk",
+      "id": 44062068,
+      "category": "classic"
+    },
+    {
+      "name": "Bloodlust",
+      "id": 42584142,
+      "category": "extreme"
+    },
+    {
+      "name": "UNKNOWN",
+      "id": 88203501,
+      "category": "extreme"
+    },
+    {
+      "name": "The Golden",
+      "id": 60978746,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Club",
+      "id": 68600127,
+      "category": "extreme"
+    },
+    {
+      "name": "Sonic Wave Infinity",
+      "id": 69685815,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Circles",
+      "id": 12169905,
+      "category": "extreme"
+    },
+    {
+      "name": "Silent Circles II",
+      "id": 18939686,
+      "category": "extreme"
+    },
+    {
+      "name": "Death Corridor",
+      "id": 10314379,
+      "category": "extreme"
+    },
+    {
+      "name": "Death Corridor Z",
+      "id": 38403655,
+      "category": "extreme"
+    },
+    {
+      "name": "Sakupen End",
+      "id": 100856004,
+      "category": "extreme"
+    },
+    {
+      "name": "GRIEF",
+      "id": 149992717,
+      "category": "demonlist"
+    },
+    {
+      "name": "Artemis 13",
+      "id": 148598469,
+      "category": "demonlist"
+    },
+    {
+      "name": "Society",
+      "id": 127323087,
+      "category": "demonlist"
+    },
+    {
+      "name": "Thinking Space II",
+      "id": 119544028,
+      "category": "demonlist"
+    },
+    {
+      "name": "Amethyst",
+      "id": 119550490,
+      "category": "demonlist"
+    },
+    {
+      "name": "Flamewall",
+      "id": 126242564,
+      "category": "demonlist"
+    },
+    {
+      "name": "Tidal Wave",
+      "id": 86407629,
+      "category": "demonlist"
+    },
+    {
+      "name": "Green Bullet",
+      "id": 142896409,
+      "category": "demonlist"
+    },
+    {
+      "name": "ORBIT",
+      "id": 133175713,
+      "category": "demonlist"
+    },
+    {
+      "name": "Antarctic Lights",
+      "id": 144988390,
+      "category": "demonlist"
+    },
+    {
+      "name": "Nullscapes",
+      "id": 109780665,
+      "category": "demonlist"
+    },
+    {
+      "name": "Quanteuse processing",
+      "id": 117692518,
+      "category": "demonlist"
+    },
+    {
+      "name": "BOOBAWAMBA",
+      "id": 110816181,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Bloop",
+      "id": 135661111,
+      "category": "demonlist"
+    },
+    {
+      "name": "Every End",
+      "id": 116174063,
+      "category": "demonlist"
+    },
+    {
+      "name": "Ashley Wave Trials",
+      "id": 62912799,
+      "category": "demonlist"
+    },
+    {
+      "name": "Old Orochi",
+      "id": 136742562,
+      "category": "demonlist"
+    },
+    {
+      "name": "KILLSTEALER",
+      "id": 138781722,
+      "category": "demonlist"
+    },
+    {
+      "name": "Subsuming Vortex",
+      "id": 127997391,
+      "category": "demonlist"
+    },
+    {
+      "name": "Silent clubstep",
+      "id": 4125776,
+      "category": "demonlist"
+    },
+    {
+      "name": "Penumbral",
+      "id": 134942736,
+      "category": "demonlist"
+    },
+    {
+      "name": "Ultra Paracosm",
+      "id": 138704906,
+      "category": "demonlist"
+    },
+    {
+      "name": "andromeda",
+      "id": 114283297,
+      "category": "demonlist"
+    },
+    {
+      "name": "Anathema",
+      "id": 112313819,
+      "category": "demonlist"
+    },
+    {
+      "name": "Azure Flare",
+      "id": 149290595,
+      "category": "demonlist"
+    },
+    {
+      "name": "Defeated Circles",
+      "id": 120012581,
+      "category": "demonlist"
+    },
+    {
+      "name": "Avernus",
+      "id": 89496627,
+      "category": "demonlist"
+    },
+    {
+      "name": "FOREST OF SPIKES",
+      "id": 145709435,
+      "category": "demonlist"
+    },
+    {
+      "name": "Acheron",
+      "id": 73667628,
+      "category": "demonlist"
+    },
+    {
+      "name": "METROPOLIS",
+      "id": 144560194,
+      "category": "demonlist"
+    },
+    {
+      "name": "Spectre",
+      "id": 110815379,
+      "category": "demonlist"
+    },
+    {
+      "name": "Menace",
+      "id": 107805281,
+      "category": "demonlist"
+    },
+    {
+      "name": "Abyss of Darkness",
+      "id": 49896559,
+      "category": "demonlist"
+    },
+    {
+      "name": "Tunnel of Despair",
+      "id": 91351939,
+      "category": "demonlist"
+    },
+    {
+      "name": "Kyouki",
+      "id": 86018142,
+      "category": "demonlist"
+    },
+    {
+      "name": "Sacrifice",
+      "id": 141052363,
+      "category": "demonlist"
+    },
+    {
+      "name": "Based After Based",
+      "id": 110534288,
+      "category": "demonlist"
+    },
+    {
+      "name": "cognitohazard",
+      "id": 130891319,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Lightning Rod",
+      "id": 93917076,
+      "category": "demonlist"
+    },
+    {
+      "name": "Maniacal Chains",
+      "id": 48991380,
+      "category": "demonlist"
+    },
+    {
+      "name": "Slaughterhouse",
+      "id": 27690100,
+      "category": "demonlist"
+    },
+    {
+      "name": "Subterminal Point",
+      "id": 113599729,
+      "category": "demonlist"
+    },
+    {
+      "name": "KOCMOC",
+      "id": 87665224,
+      "category": "demonlist"
+    },
+    {
+      "name": "BEING HOME",
+      "id": 130327668,
+      "category": "demonlist"
+    },
+    {
+      "name": "Deimos",
+      "id": 93091893,
+      "category": "demonlist"
+    },
+    {
+      "name": "zorin",
+      "id": 134541844,
+      "category": "demonlist"
+    },
+    {
+      "name": "Prismline",
+      "id": 135148907,
+      "category": "demonlist"
+    },
+    {
+      "name": "CHIL",
+      "id": 114281093,
+      "category": "demonlist"
+    },
+    {
+      "name": "ace",
+      "id": 138215607,
+      "category": "demonlist"
+    },
+    {
+      "name": "BASSLINE JUNKIE",
+      "id": 143300771,
+      "category": "demonlist"
+    },
+    {
+      "name": "Sakupen Circles",
+      "id": 76962930,
+      "category": "demonlist"
+    },
+    {
+      "name": "AMY",
+      "id": 148120101,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Salt Factory",
+      "id": 113045735,
+      "category": "demonlist"
+    },
+    {
+      "name": "Master of Puppets",
+      "id": 136396693,
+      "category": "demonlist"
+    },
+    {
+      "name": "Lost in Time 2",
+      "id": 148297431,
+      "category": "demonlist"
+    },
+    {
+      "name": "Silentlocked",
+      "id": 113959291,
+      "category": "demonlist"
+    },
+    {
+      "name": "Eyes in the Water",
+      "id": 95851008,
+      "category": "demonlist"
+    },
+    {
+      "name": "CONVULSION",
+      "id": 113322063,
+      "category": "demonlist"
+    },
+    {
+      "name": "Bellatrix",
+      "id": 146888428,
+      "category": "demonlist"
+    },
+    {
+      "name": "Snowbound",
+      "id": 120289520,
+      "category": "demonlist"
+    },
+    {
+      "name": "Shadow Of The Past",
+      "id": 143909846,
+      "category": "demonlist"
+    },
+    {
+      "name": "Firework",
+      "id": 75206202,
+      "category": "demonlist"
+    },
+    {
+      "name": "Through The Gates",
+      "id": 49072489,
+      "category": "demonlist"
+    },
+    {
+      "name": "Apocalyptic Trilogy",
+      "id": 113443235,
+      "category": "demonlist"
+    },
+    {
+      "name": "Pinnacle of Life",
+      "id": 144012996,
+      "category": "demonlist"
+    },
+    {
+      "name": "NervHell",
+      "id": 143718114,
+      "category": "demonlist"
+    },
+    {
+      "name": "KOSETSU",
+      "id": 109439644,
+      "category": "demonlist"
+    },
+    {
+      "name": "BLAZEIT",
+      "id": 143757358,
+      "category": "demonlist"
+    },
+    {
+      "name": "Voltage",
+      "id": 131599104,
+      "category": "demonlist"
+    },
+    {
+      "name": "NOMAD",
+      "id": 115077305,
+      "category": "demonlist"
+    },
+    {
+      "name": "Loops of Fury",
+      "id": 126571887,
+      "category": "demonlist"
+    },
+    {
+      "name": "Fracture",
+      "id": 99703915,
+      "category": "demonlist"
+    },
+    {
+      "name": "poocubed",
+      "id": 85133223,
+      "category": "demonlist"
+    },
+    {
+      "name": "Hazard Duty Pay",
+      "id": 104359956,
+      "category": "demonlist"
+    },
+    {
+      "name": "Calibrate",
+      "id": 136981369,
+      "category": "demonlist"
+    },
+    {
+      "name": "MINUSdry",
+      "id": 89414220,
+      "category": "demonlist"
+    },
+    {
+      "name": "Deadlier Clubstep",
+      "id": 96314787,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Hallucination",
+      "id": 81139702,
+      "category": "demonlist"
+    },
+    {
+      "name": "Blooming Blossoms",
+      "id": 130293163,
+      "category": "demonlist"
+    },
+    {
+      "name": "COMBUSTION",
+      "id": 94359172,
+      "category": "demonlist"
+    },
+    {
+      "name": "Saul Goodman",
+      "id": 90477539,
+      "category": "demonlist"
+    },
+    {
+      "name": "garden",
+      "id": 128105257,
+      "category": "demonlist"
+    },
+    {
+      "name": "BRITNEY NO SCLEARS",
+      "id": 125317359,
+      "category": "demonlist"
+    },
+    {
+      "name": "Stellar Night",
+      "id": 83244159,
+      "category": "demonlist"
+    },
+    {
+      "name": "DISTORTION",
+      "id": 144371160,
+      "category": "demonlist"
+    },
+    {
+      "name": "Gaggatrondra",
+      "id": 114990369,
+      "category": "demonlist"
+    },
+    {
+      "name": "Sevvend Clubstep",
+      "id": 120255728,
+      "category": "demonlist"
+    },
+    {
+      "name": "Edge of Destiny",
+      "id": 89187968,
+      "category": "demonlist"
+    },
+    {
+      "name": "Losing Your Mind",
+      "id": 139508889,
+      "category": "demonlist"
+    },
+    {
+      "name": "ETERNALtheory",
+      "id": 92196326,
+      "category": "demonlist"
+    },
+    {
+      "name": "Haunted Ship",
+      "id": 143523624,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Plunge",
+      "id": 113220284,
+      "category": "demonlist"
+    },
+    {
+      "name": "Solar Flare",
+      "id": 90390075,
+      "category": "demonlist"
+    },
+    {
+      "name": "The Catacombs",
+      "id": 104232191,
+      "category": "demonlist"
+    },
+    {
+      "name": "Mayhem",
+      "id": 82544060,
+      "category": "demonlist"
+    },
+    {
+      "name": "LIMBO",
+      "id": 86084399,
+      "category": "demonlist"
+    },
+    {
+      "name": "Codependence",
+      "id": 62556400,
+      "category": "demonlist"
+    },
+    {
+      "name": "Collapse",
+      "id": 113256247,
+      "category": "demonlist"
+    },
+    {
+      "name": "Belladonna",
+      "id": 94969889,
+      "category": "demonlist"
+    }
+  ]
+}
